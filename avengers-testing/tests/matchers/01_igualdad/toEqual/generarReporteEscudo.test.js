@@ -1,4 +1,4 @@
-const { generarReporteEscudo } = require('../../../src/matchers/toEqual/generarReporteEscudo');
+const { generarReporteEscudo } = require('../../../../src/matchers/01_igualdad/toEqual/generarReporteEscudo');
 
 describe('Generación de reporte de escudo', () => {
 

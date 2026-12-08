@@ -1,4 +1,4 @@
-const { registrarMisiones } = require('../../../src/matchers/toStrictEqual/registrarMisiones');
+const { registrarMisiones } = require('../../../../src/matchers/01_igualdad/toStrictEqual/registrarMisiones');
 
 describe('Registro de misiones', () => {
 

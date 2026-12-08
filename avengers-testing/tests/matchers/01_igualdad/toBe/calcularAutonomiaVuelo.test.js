@@ -1,5 +1,5 @@
 const {calcularAutonomiaVuelo} = 
-    require('../../../src/matchers/toBe/calcularAutonomiaVuelo');
+    require('../../../../src/matchers/01_igualdad/toBe/calcularAutonomiaVuelo');
 
 describe('Autonomía de vuelo de Iron Man', () => {
 
