@@ -11,7 +11,7 @@ describe('Autorización de misión de Hulk', () => {
             energia, controlEmocional, lesionado
         );
 
-        expect(resultado).toBeTruthy();
+        expect(resultado).toBeTruthy    ();
     });
 
 });
