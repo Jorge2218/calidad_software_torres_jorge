@@ -1,0 +1,17 @@
+{
+  "name": "avengers-testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tests": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "-": "^0.0.1-security.1",
+    "jest": "^30.5.2",
+    "save-dev": "^0.0.1-security"
+  }
+}
